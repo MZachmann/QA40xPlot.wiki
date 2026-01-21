@@ -10,7 +10,7 @@ Signals from WAV files
 
 Playing an external generator
 
-FFT Parameters
+Sampling Parameters
 
 Waveform Generators
 
