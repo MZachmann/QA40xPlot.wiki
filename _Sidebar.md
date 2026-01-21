@@ -2,4 +2,35 @@ Graphing
 
 DUT Voltage Modes
 
-Configurations
+Loading and Saving Configurations
+
+Get, Load, and Save Test Results
+
+Signals from WAV files
+
+Playing an external generator
+
+FFT Parameters
+
+Waveform Generators
+
+Multiple Entry Fields
+
+Spectrum Test
+
+Intermodulation test
+
+Scope Test
+
+Distortion vs Frequency
+
+Distortion vs Amplitude
+
+Frequency Response Test
+
+Gain Test
+
+Impedance Test
+
+Crosstalk Test
+
