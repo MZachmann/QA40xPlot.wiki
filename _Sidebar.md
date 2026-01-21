@@ -22,9 +22,9 @@ Intermodulation test
 
 Scope Test
 
-Distortion vs Frequency
+Distortion vs Frequency Test
 
-Distortion vs Amplitude
+Distortion vs Amplitude Test
 
 Frequency Response Test
 
