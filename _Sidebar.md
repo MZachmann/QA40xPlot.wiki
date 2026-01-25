@@ -4,7 +4,7 @@
 
 [DUT Voltage Modes](https://github.com/MZachmann/QA40xPlot/wiki/DUT-Voltage-Modes)
 
-Loading and Saving Configurations
+[Loading and Saving Configurations](https://github.com/MZachmann/QA40xPlot/wiki/Configurations)
 
 Get, Load, and Save Test Results
 
