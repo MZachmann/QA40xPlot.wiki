@@ -1,4 +1,4 @@
-Graphing
+[Graphing](https://github.com/MZachmann/QA40xPlot/wiki/Graphing)
 
 DUT Voltage Modes
 
