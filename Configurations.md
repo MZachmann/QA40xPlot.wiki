@@ -4,4 +4,4 @@ The configuration file contains every settable configuration within the applicat
 
 Click the image below to see how configurations work with QA40xPlot
 
-[![QA40xPlot Configurations](https://img.youtube.com/vi/XhD3jCENmjk/0.jpg)](https://www.youtube.com/watch?v=XhD3jCENmjk)
+[![QA40xPlot Configurations](https://img.youtube.com/vi/GvarTkZjrps/0.jpg)](https://www.youtube.com/watch?v=GvarTkZjrps)
