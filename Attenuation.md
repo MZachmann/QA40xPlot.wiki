@@ -4,4 +4,5 @@ At 0dB attenuation the overload is just over a volt but the noise floor is very 
 
 At 42dB attenuation the overload is just over 40 volts ac (RMS) but the noise floor is elevated due to the series resistance.
 
-Click the image below to see how automatic attenuation works.
+Click the image below to see how the attenuation block works.
+[![QA40xPlot Graphing](https://img.youtube.com/vi/jS8_nrYXLtA/0.jpg)](https://www.youtube.com/watch?v=jS8_nrYXLtA)
