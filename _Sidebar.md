@@ -6,7 +6,7 @@
 
 [Loading and Saving Configurations](https://github.com/MZachmann/QA40xPlot/wiki/Configurations)
 
-Get, Load, and Save Test Results
+[Get, Load, and Save Test Results](https://github.com/MZachmann/QA40xPlot/wiki/Get,-Load,-and-Save-Test-Results)
 
 Signals from WAV files
 
