@@ -1,5 +1,7 @@
 [Graphing](https://github.com/MZachmann/QA40xPlot/wiki/Graphing)
 
+[Attenuation](https://github.com/MZachmann/QA40xPlot/wiki/Attenuation)
+
 DUT Voltage Modes
 
 Loading and Saving Configurations
