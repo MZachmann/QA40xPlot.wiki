@@ -7,4 +7,4 @@ Load - load the test result and configuration. This will not only show the resul
 Save - save the current test results and configuration. This file is saved as a ZIP file, usually with a .plt.zip suffix. The PLT file inside is a Json format text file.
 
 Click the image below to see Get, Load, and Save in use.
-[![QA40xPlot Get, Load, and Save Test Results](https://img.youtube.com/vi/XhD3jCENmjk/0.jpg)](https://www.youtube.com/watch?v=XhD3jCENmjk)
+[![QA40xPlot Get, Load, and Save Test Results](https://img.youtube.com/vi/kkk/0.jpg)](https://www.youtube.com/watch?v=kkk)
