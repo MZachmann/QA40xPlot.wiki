@@ -2,7 +2,7 @@
 
 [Attenuation](https://github.com/MZachmann/QA40xPlot/wiki/Attenuation)
 
-DUT Voltage Modes
+[DUT Voltage Modes](https://github.com/MZachmann/QA40xPlot/wiki/DUT-Voltage-Modes)
 
 Loading and Saving Configurations
 
