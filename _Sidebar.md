@@ -12,7 +12,7 @@
 
 [Signals from WAV files](Signals-from-WAV-files)
 
-Playing an external generator
+[Playing an External Generator](Playing-an-External-Generator)
 
 Sampling Parameters
 
