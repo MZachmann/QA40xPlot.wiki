@@ -8,7 +8,7 @@
 
 [Get, Load, and Save Test Results](https://github.com/MZachmann/QA40xPlot/wiki/Get,-Load,-and-Save-Test-Results)
 
-Signals from WAV files
+[Signals from WAV files](Signals-from-WAV-files)
 
 Playing an external generator
 
