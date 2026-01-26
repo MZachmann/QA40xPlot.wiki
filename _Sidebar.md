@@ -14,7 +14,7 @@
 
 [Playing an External Generator](Playing-an-External-Generator)
 
-Sampling Parameters
+[Sampling Parameters](Sampling-Parameters)
 
 Waveform Generators
 
