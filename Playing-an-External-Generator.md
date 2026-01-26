@@ -6,9 +6,9 @@ To use the signal generator it must be support by Windows as a sound device. The
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/9d534761-9106-4760-b38d-8dba27695f98" />
 
-Play Audio With: select from only the QA40x, both device, or only the selected sound device. If you select only the selected device then the QA40x generator is turned off.
+Play Audio With: select from only the QA40x, both devices, or only the selected sound device. If you select only the selected device then the QA40x generator is turned off. If you select the QA40x then all other Play Device options are ignored.
 
-Play Device Channels: because QA40xPlot has to synchronize the sound device differently that an internal generator it's important to tell the program which channels use sound device input. The options include None, Left, Right, and Both. **If you select None then the external device is not used** (no matter what other sound options are set).
+Play Device Channels: because QA40xPlot has to synchronize the sound device differently than an internal generator it's important to tell the program which channels use sound device input. The options include None, Left, Right, and Both. **If you select None then the external device will not be synchronized**.
 
 Play Device Name: this is a dropdown with all recognized Windows sound devices. Pick the one you want.
 
