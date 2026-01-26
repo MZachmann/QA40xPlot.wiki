@@ -1,4 +1,4 @@
-QA40xPlot has the ability to use any WAV file as the source signal through your QA40x analyzer. This is (almost) as simple as just entering it into the dialog. In fact, in Spectrum, and Oscilloscope, you get a waveform choice.
+QA40xPlot has the ability to use any WAV file as the source signal through your QA40x analyzer. This is (almost) as simple as just entering it into the dialog. In fact, in Spectrum and Oscilloscope you get a waveform choice.
 
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/2ada93ec-35c3-4d0e-a8b1-ac90287aa243" />
 
