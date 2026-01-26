@@ -6,7 +6,9 @@ Select WaveFile from the list then click the Eighth-Note button and select a WAV
 
 <img width="231" alt="image" src="https://github.com/user-attachments/assets/04c8bff0-19c2-4ece-a59e-9a2dfe01891e" />
 
-There is some processing done to the file to make it fit into your selected FFT Size and Sample Rate. The wave is resampled to your sample rate and the size is either trimmed to fit the FFT Size or padded with silence to fill the FFT Size. Remember the total sweep time is FFT Size / Sample Rate seconds.
+There is some processing done to the file to make it fit into your selected FFT Size and Sample Rate. The wave is resampled to your sample rate and the size is either trimmed to fit the FFT Size or padded with silence to fill the FFT Size. Also, the waveform is scaled so that the maximum RMS amplitude is your selected generator voltage.
+
+Remember the total sweep time is FFT Size / Sample Rate seconds.
 
 To try this out it is probably simplest to use the Oscilloscope where you can see the waveform.
 
