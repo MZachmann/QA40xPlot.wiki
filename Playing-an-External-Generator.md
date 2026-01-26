@@ -2,7 +2,7 @@ If you are testing a DAC or other signal source then it is easy to have QA40xPlo
 
 ## Setup
 
-To use the signal generator it must be support by Windows as a sound device. There are a few relevant Settings->
+To use the signal generator it must be supported by Windows as a sound device. There are a few relevant Settings->
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/9d534761-9106-4760-b38d-8dba27695f98" />
 
