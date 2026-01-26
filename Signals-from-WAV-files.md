@@ -12,5 +12,4 @@ Remember the total sweep time is FFT Size / Sample Rate seconds.
 
 To try this out it is probably simplest to use the Oscilloscope where you can see the waveform.
 
-Click the image below to see a WAV file in use.
-[![QA40xPlot WaveFile](https://img.youtube.com/vi/kkk/0.jpg)](https://www.youtube.com/watch?v=kkk)
+
