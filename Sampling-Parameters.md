@@ -17,6 +17,6 @@ Here is the standard sampling block->
 ## Recommendations
 A large percentage of the time using a Sampling Rate of 96000 samples per second, FFT Size of 64K, and Windowing of Hann will work with good performance.
 
-We recommend a faster sampling rate for chirps because the chirp signal gets noisier at the top frequency range. Extending the top range by having a higher sample rate enables more accuracy in the 40-50KHz region which can be useful. We also recommend more data points if the chirp extends over lots of octaves to ensure enough of the sweep covers each frequency.
+We recommend a faster sampling rate for chirps because the chirp signal gets noisier at the top frequency range. Extending the top range by having a higher sample rate enables more accuracy in the 40-50KHz region which can be useful. We also recommend more data points (so maybe an FFT Size of 128K or 256K) if the chirp extends over lots of octaves to ensure enough of the sweep time covers each frequency. The best thing to do with chirps is limit their frequency range to only the frequencies you actually care about instead of being lazy and using 20-20KHz for everything.
 
 We recommend using Hann windowing (good amplitude accuracy and very little smearing of the frequency response) except in the rare case when you have an external signal generator with variance at the start time. Then it may make sense to use Kaiser windows, which will have slightly lower frequency accuracy but more resilience in the face of start-time variation.
