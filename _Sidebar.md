@@ -1,12 +1,12 @@
-[Graphing](https://github.com/MZachmann/QA40xPlot/wiki/Graphing)
+[Graphing](Graphing)
 
-[Attenuation](https://github.com/MZachmann/QA40xPlot/wiki/Attenuation)
+[Attenuation](Attenuation)
 
-[DUT Voltage Modes](https://github.com/MZachmann/QA40xPlot/wiki/DUT-Voltage-Modes)
+[DUT Voltage Modes](DUT-Voltage-Modes)
 
-[Loading and Saving Configurations](https://github.com/MZachmann/QA40xPlot/wiki/Configurations)
+[Loading and Saving Configurations](Configurations)
 
-[Get, Load, and Save Test Results](https://github.com/MZachmann/QA40xPlot/wiki/Get,-Load,-and-Save-Test-Results)
+[Get, Load, and Save Test Results](Get,-Load,-and-Save-Test-Results)
 
 [Signals from WAV files](Signals-from-WAV-files)
 
