@@ -39,5 +39,7 @@ Gain Test
 
 Impedance Test
 
+Settings Page
+
 Crosstalk Test
 
