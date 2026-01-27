@@ -20,12 +20,12 @@ The **Summary Data** box for the spectrum test is extensive. It updates in real-
 
 <img height="214" alt="image" src="https://github.com/user-attachments/assets/d92c3cc8-bc4d-4d89-b24e-91439eed48c8" />  <img height="214" alt="image" src="https://github.com/user-attachments/assets/7add7049-cf96-45b4-941e-7ad15d828a0b" />
 
-The right and left Data Summaries shown above differ by:
+The Data Summary shown on the right above differs by:
 
-* check off the % - Data Summary option to show values in V instead of %
+* Check off the % - Data Summary option to show values in V instead of %
 * Use Y axis units of dBu to cause the two absolute voltages (N and Fundamental) to display in dBu
 
-In addition,
+Other Spectrum Options include->
 
 * Check **Harmonic Markers** on to have the program automatically add a marker on each harmonic. 
 * Check **Power Markers** to have it add a marker on each Power harmonic (up to 3). There is a Setting to pick 50 or 60Hz power line.
