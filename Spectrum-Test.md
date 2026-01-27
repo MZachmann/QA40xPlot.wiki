@@ -1,9 +1,8 @@
 The Spectrum test basically displays the voltage of every frequency from 1... sample rate/2. It is one of the most ubiquitous and useful tests in the application. (1)
 
-
 Click the image below to watch the Spectrum Test video.
 
-[![QA40xPlot Overview](https://img.youtube.com/vi/j2nW612C5nk/0.jpg)](https://www.youtube.com/watch?v=j2nW612C5nk)
+[![QA40xPlot Overview](https://img.youtube.com/vi/sMvKNEtmjTk/0.jpg)](https://www.youtube.com/watch?v=sMvKNEtmjTk)
 
 Generally you run the test with a single frequency Sine wave. With a theoretical perfect DUT this signal would graph as a horizontal line at 0 (no voltage at any frequency) other than a spike at the fundamental sine frequency with height = the RMS voltage of the signal. In practice, there are three other common distractions.
 
