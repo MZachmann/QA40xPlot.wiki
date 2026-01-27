@@ -18,8 +18,8 @@ The test definition includes the Attenuation block, the usual Generator options 
 
 The Summary Data box for the spectrum test is extensive. It updates in real-time as the test runs repeatedly and it displays numerous standard audio statistics for the first two displayed channels (including files you Get).
 
-<img height="214" alt="image" src="https://github.com/user-attachments/assets/b4957fd8-328d-40a4-934a-827e67ffab3c" /><img height="214" alt="image" src="https://github.com/user-attachments/assets/05b63d11-ccbe-4ef4-bf3d-9a5b22b0f1a1" />
+<img height="214" alt="image" src="https://github.com/user-attachments/assets/d92c3cc8-bc4d-4d89-b24e-91439eed48c8" /><img height="214" alt="image" src="https://github.com/user-attachments/assets/7add7049-cf96-45b4-941e-7ad15d828a0b" />
 
-The right hand summary shows things in V instead of %.
+By checking off the % - Data Summary option the right hand summary shows things in V instead of %. By using Y axis units of dBu the two absolute voltages in the right hand summary (N and Fundamental) are in dBu rather than dBV.
 
 
