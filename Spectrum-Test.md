@@ -18,11 +18,17 @@ The test definition includes the Attenuation block, the usual Generator options 
 
 The **Summary Data** box for the spectrum test is extensive. It updates in real-time as the test runs repeatedly and it displays numerous standard audio statistics for the first two displayed channels (including files you Get).
 
-<img height="214" alt="image" src="https://github.com/user-attachments/assets/d92c3cc8-bc4d-4d89-b24e-91439eed48c8" /><img height="214" alt="image" src="https://github.com/user-attachments/assets/7add7049-cf96-45b4-941e-7ad15d828a0b" />
+<img height="214" alt="image" src="https://github.com/user-attachments/assets/d92c3cc8-bc4d-4d89-b24e-91439eed48c8" />  <img height="214" alt="image" src="https://github.com/user-attachments/assets/7add7049-cf96-45b4-941e-7ad15d828a0b" />
 
-By checking off the % - Data Summary option the right hand summary shows things in V instead of %. By using Y axis units of dBu the two absolute voltages in the right hand summary (N and Fundamental) are in dBu rather than dBV.
+The right and left Data Summaries shown above differ by:
 
-Check **Harmonic Markers** on to have the program automatically add a marker on each harmonic. Check **Power Markers** to have it add a marker on each Power harmonic (up to 3). There is a Setting to pick 50 or 60Hz power line.
+* check off the % - Data Summary option to show values in V instead of %
+* Use Y axis units of dBu to cause the two absolute voltages (N and Fundamental) to display in dBu
+
+In addition,
+
+* Check **Harmonic Markers** on to have the program automatically add a marker on each harmonic. 
+* Check **Power Markers** to have it add a marker on each Power harmonic (up to 3). There is a Setting to pick 50 or 60Hz power line.
 
 Note 1: actually the frequency distance between data points is FFT Size / Sample Rate Hz.
 
