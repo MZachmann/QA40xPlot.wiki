@@ -1,4 +1,4 @@
-The Spectrum test basically displays the voltage of every frequency from 1... sample rate/2. It is one of the most ubiquitous and useful tests in the application.
+The Spectrum test basically displays the voltage of every frequency from 1... sample rate/2. It is one of the most ubiquitous and useful tests in the application. (1)
 
 Generally you run the test with a single frequency Sine wave. With a theoretical perfect DUT this signal would graph as a horizontal line at 0 (no voltage at any frequency) other than a spike at the fundamental sine frequency with height = the RMS voltage of the signal. In practice, there are three other common distractions.
 
@@ -23,4 +23,6 @@ The **Summary Data** box for the spectrum test is extensive. It updates in real-
 By checking off the % - Data Summary option the right hand summary shows things in V instead of %. By using Y axis units of dBu the two absolute voltages in the right hand summary (N and Fundamental) are in dBu rather than dBV.
 
 Check **Harmonic Markers** on to have the program automatically add a marker on each harmonic. Check **Power Markers** to have it add a marker on each Power harmonic (up to 3). There is a Setting to pick 50 or 60Hz power line.
+
+Note 1: actually the frequency distance between data points is FFT Size / Sample Rate Hz.
 
