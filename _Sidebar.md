@@ -25,7 +25,7 @@ Multiple Entry Fields
 
 [Spectrum Test](Spectrum-Test)
 
-Intermodulation test
+[Intermodulation Test](Intermodulation-Distortion-Test)
 
 Scope Test
 
