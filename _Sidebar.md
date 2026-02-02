@@ -27,7 +27,7 @@ Multiple Entry Fields
 
 [Intermodulation Test](Intermodulation-Distortion-Test)
 
-Scope Test
+[Scope Test](Scope-Test)
 
 Distortion vs Frequency Test
 
