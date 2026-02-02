@@ -16,11 +16,6 @@
 
 [Sampling Parameters](Sampling-Parameters)
 
-Waveform Generators
-
-Multiple Entry Fields
-
-
 ***
 
 [Spectrum Test](Spectrum-Test)
