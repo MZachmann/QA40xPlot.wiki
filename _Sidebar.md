@@ -32,7 +32,7 @@ Frequency Response Test
 
 Gain Test
 
-Impedance Test
+[Impedance Test](Impedance-Test)
 
 Settings Page
 
