@@ -1,5 +1,7 @@
 [Home](./)
 
+[Installation](Installation)
+
 [Graphing](Graphing)
 
 [Attenuation](Attenuation)
