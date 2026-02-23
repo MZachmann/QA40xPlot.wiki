@@ -1,5 +1,5 @@
 # Requirements
-QA40xPlot requires Windows 10 or Windows 11 and a moderate PC. A typical laptop should work fine though very long spectral ffts can tax the cpu (mainly due to the plot complexity). The standard application deliverables is an x64 not-ARM application but if there is demand both could be available.
+QA40xPlot requires Windows 10 or Windows 11 and a moderate PC. A typical laptop should work fine though very long spectral ffts can tax the cpu (mainly due to the plot complexity). The standard application deliverable is an x64 not-ARM application but if there is demand an ARM version could be available.
 
 # Installer
 
