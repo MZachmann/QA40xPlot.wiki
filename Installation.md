@@ -15,6 +15,5 @@ The installer may be run from [github-io](https://mzachmann.github.io/). Once in
 All application source code (except 3rd party libraries and the installer key file) is in this repository. It is generally updated when the binary is updated.
 
 ## Runnable Program Files
-The simplest way to get the application files is by installing the application. Once that finishes, run the program and when the icon appears on the taskbar you may right-click it then right-click QA40xPlot then Properties to see where the executing application lives. This will be a unique folder name in C:/Users/YourName/AppData/Local/Apps; essentially the sandbox. That folder is the entire running app and it's portable - you can copy it elsewhere and use it.
-
+The simplest way to get the application files is by browsing to the [github-io repository](https://github.com/MZachmann/mzachmann.github.io/tree/main/QAPlot) for the binaries. The .application file is the runnable shell. The standard runnable is in the QAPlot folder.
 
