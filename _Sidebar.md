@@ -12,6 +12,8 @@ File Open and File Save
 
 [Graphing](Graphing)
 
+History View for Tests
+
 [Loading and Saving Configurations](Configurations)
 
 [Playing an External Generator](Playing-an-External-Generator)
