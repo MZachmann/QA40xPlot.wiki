@@ -34,7 +34,7 @@ History View for Tests
 
 Distortion vs Amplitude Test
 
-Frequency Response Test
+[Frequency Response Test](Frequency-Response-Test)
 
 Gain Test
 
