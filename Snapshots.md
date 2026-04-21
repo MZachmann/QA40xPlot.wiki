@@ -13,6 +13,8 @@ Each time you start the program it starts saving snapshots at number 1, so they 
 
 See a very short video below.
 
+[![QA40xPlot Snapshots](https://img.youtube.com/vi/ng4mgtgaMMc/0.jpg)](https://www.youtube.com/watch?v=ng4mgtgaMMc)
+
 
 
 
