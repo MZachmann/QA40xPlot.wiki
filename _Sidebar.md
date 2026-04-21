@@ -22,6 +22,8 @@ History View for Tests
 
 [Signals from WAV files](Signals-from-WAV-files)
 
+[Snapshots](Snapshots)
+
 ***
 
 [Spectrum Test](Spectrum-Test)
