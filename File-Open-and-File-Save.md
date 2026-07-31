@@ -15,3 +15,5 @@ The file contains a tree of data as seen below. Note that all the data in each t
 
 Click the image below to see a discussion of File Open and File Save
 [![QA40xPlot DUT Voltage Modes](https://img.youtube.com/vi/-ZUYSxcUs10/0.jpg)](https://www.youtube.com/watch?v=-ZUYSxcUs10)
+
+File Get... which was added recently, loads an entire file but places the data into the first 'get' entry for each test that has data. Try it with a saved file and it's pretty clear.
